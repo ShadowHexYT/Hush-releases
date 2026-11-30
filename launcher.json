@@ -3,7 +3,7 @@
   "id": "hush",
   "name": "Hush",
   "type": "app",
-  "description": "A Spicetify mod for Spotify: listening stats, levels and achievements, layouts and themes, smart song lists, built-in lyrics, loops and true shuffle, playlist banners. One click puts stock Spotify back.",
+  "description": "A mod for the Spotify app: new layouts and themes, listening stats, levels and achievements, scores and notes, synced lyrics, smart song lists and more. Works on its own, keeps itself working after Spotify updates, and one click puts stock Spotify back.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
