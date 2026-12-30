@@ -3,7 +3,7 @@
   "id": "hush",
   "name": "Hush",
   "type": "app",
-  "description": "Customize Spotify on Windows and Apple silicon Macs with synced lyrics, listening stats, scores, and smart song lists. Build playlists from an artist, back them up, and restore a copy. Hush Manager keeps the mod updated and can restore stock Spotify.",
+  "description": "Customize Spotify on Windows and Apple silicon Macs with Bloom, Encore, Sleeve, or Signal. Keep stock Spotify if you prefer. Get synced lyrics, listening stats, scores, artist playlist tools, and playlist backups. Hush Manager installs and updates the mod.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
